@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2](https://github.com/jdx/netrc-jdx/compare/v1.0.1...v1.0.2) - 2026-12-31
+
+### Other
+
+- *(release)* sign in to Claude without a stored API key ([#15](https://github.com/jdx/netrc-jdx/pull/15))
+- *(deps)* update jdx/mise-action action to v5.6.2 ([#13](https://github.com/jdx/netrc-jdx/pull/13))
+
 ## [1.0.1](https://github.com/jdx/netrc-jdx/compare/v1.0.0...v1.0.1) - 2026-12-18
 
 ### Other
