@@ -7,5 +7,13 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/jdx/netrc-jdx"
 keywords = ["netrc", "parser"]
 categories = ["parser-implementations"]
+# Not part of the crate, so changes there don't need a release.
+exclude = [
+    "/.github",
+    "/.gitignore",
+    "/CLAUDE.md",
+    "/communique.toml",
+    "/renovate.json",
+]
 
 [dependencies]
